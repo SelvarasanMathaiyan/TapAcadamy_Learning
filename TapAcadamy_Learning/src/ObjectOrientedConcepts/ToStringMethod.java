@@ -37,5 +37,8 @@ public class ToStringMethod {
 //	public static void main(String[] args) {
 //		String str = new String("Java");
 //		System.out.println(str); //it is print the output. because String class is override the toString() automatically. so it was show the output.
+//		String str[] = new String[] {"tap", "aca", "blr" }; //String array is array class is inherit toString(), so it is print the address.
+//		System.out.println(str);
+//		System.out.println(Arrays.toString(str)); //it is override, so print the value.
 //	}
 //}
