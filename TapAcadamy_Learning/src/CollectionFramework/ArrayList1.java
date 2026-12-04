@@ -5,6 +5,8 @@ public class ArrayList1 {
 		//ArrayList is allowed heterogeneous data.
 		//ArrayList size was auto grow and shrink. It is provide initial capacity 10. above 10 ---> currentCapacity * 3/2 + 1;
 		//It is allowed duplicate values and null values.
+		//In arrayList used data structure is Dynamic array.
+		//It is best for inserting the data rear end as well as accessing, Time complexity is O(1).
 		
 		//Add methods
 		ArrayList al1 = new ArrayList(); //You are already know the arrayList size, directly entered ArrayList(12);
