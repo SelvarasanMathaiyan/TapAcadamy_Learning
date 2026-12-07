@@ -41,5 +41,15 @@ public class ArrayDeque1 {
 		ad1.push(400);
 		ad1.push(500);
 		System.out.println(ad1);
+		System.out.println(ad1.pop());
+		System.out.println(ad1);
+		System.out.println(ad1.pop());
+		System.out.println(ad1);
+		System.out.println(ad1.pop());
+		System.out.println(ad1);
+		System.out.println(ad1.pop());
+		System.out.println(ad1);
+		System.out.println(ad1.pop());
+		System.out.println(ad1);
 	}
 }
