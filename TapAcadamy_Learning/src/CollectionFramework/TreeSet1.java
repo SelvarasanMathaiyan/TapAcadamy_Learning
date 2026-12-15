@@ -7,7 +7,7 @@ public class TreeSet1 {
 		//It is provide the output sorted order.
 		//Duplicates and Null values are not allowed.
 		//Heterogeneous data's are not allowed.
-		
+		//TreeSet default capacity is 0.
 		
 		TreeSet ts = new TreeSet();
 		ts.add(120);
@@ -18,5 +18,7 @@ public class TreeSet1 {
 		ts.add(140); 
 		ts.add(160);
 		System.out.println(ts);
+		System.out.println(ts.ceiling(140));
+		System.out.println(ts.higher(140));
 	}
 }
