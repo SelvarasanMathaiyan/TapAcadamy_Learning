@@ -2,9 +2,10 @@ package CollectionFramework;
 import java.util.*;
 public class PriorityQueue1 {
 	public static void main(String[] args) {
+		//PriorityQueue represented as a balanced binary heap.
 		//PriorityQueue used the data structure is Min-Heap.
-		//The parent value is always lesser than child value.
 		//Every parent has two children.
+		//The parent value is always lesser than child value.
 		//PriorityQuque default capacity 11. If need more capacity---> 2 * (n + 1).
 		//Duplicates are allowed. Null is not allowed.
 		//Heterogeneous data's are not allowed.
