@@ -7,8 +7,8 @@ public class HashSet1 {
 		//Duplicates values are not allowed.
 		//Null (Single value) is allowed
 		//Heterogeneous data's are allowed.
-		//TreeSet default capacity is 16. The capacity is complete almost 75%(12 location), the load factor was automatically double the capacity.
-		//TreeSet only works for traversing loops enhanced for loop and iterator.
+		//HashSet default capacity is 16. The capacity is complete almost 75%(12 location), the load factor was automatically double the capacity.
+		//HashSet only works for traversing loops enhanced for loop and iterator.
 		//default capacity and load factor was changeable using the constructor.
 		//It is not preserve the order of insertion.
 		HashSet hs = new HashSet();
